@@ -23,7 +23,7 @@ Get the zip from the [latest release](https://github.com/BartuAbiHD/Stronghold4-
 ## Usage
 
 1. Run `Stronghold4Trainer.exe` (separate window) or `Stronghold4Loader.exe` (console).
-2. If the game is closed, it asks you once for the `Stronghold4.exe` in the game's main folder, then starts the game.
+2. `Stronghold4Loader.exe` starts the game if it is closed (it asks once for the `Stronghold4.exe` in the game's main folder). With `Stronghold4Trainer.exe`, start the game yourself.
 3. The trainer is injected automatically.
 4. Load a match, then use the buttons or press **F3** in game.
 
@@ -50,5 +50,5 @@ Both programs check GitHub on start and offer to install a newer version.
 
 1. [Son sürümden](https://github.com/BartuAbiHD/Stronghold4-Trainer/releases/latest) zip'i indirip 3 dosyayı aynı klasöre çıkarın.
 2. `Stronghold4Trainer.exe` veya `Stronghold4Loader.exe` dosyasını çalıştırın.
-3. Oyun kapalıysa ilk seferde oyunun ana dizinindeki `Stronghold4.exe` dosyasını seçin; gerisi otomatik.
-4. Bir maç yükleyin, butonları veya oyun içinde **F3** menüsünü kullanın.
+3. `Stronghold4Loader.exe`, oyun kapalıysa açar (ilk seferde oyunun ana dizinindeki `Stronghold4.exe` dosyasını seçin). `Stronghold4Trainer.exe` kullanıyorsanız oyunu kendiniz açın.
+4. Bir maç yükleyin, butonları veya oyun içinde **F3** / **INSERT** menüsünü kullanın.
