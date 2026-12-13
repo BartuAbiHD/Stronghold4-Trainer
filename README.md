@@ -22,10 +22,10 @@ Get the zip from the [latest release](https://github.com/BartuAbiHD/Stronghold4-
 
 ## Usage
 
-1. Run `Stronghold4Trainer.exe` (separate window) or `Stronghold4Loader.exe` (console).
-2. `Stronghold4Loader.exe` starts the game if it is closed (it asks once for the `Stronghold4.exe` in the game's main folder). With `Stronghold4Trainer.exe`, start the game yourself.
-3. The trainer is injected automatically.
-4. Load a match, then use the buttons or press **F3** in game.
+1. Download the zip from the [latest release](https://github.com/BartuAbiHD/Stronghold4-Trainer/releases/latest) and extract all 3 files into the same folder.
+2. Run `Stronghold4Trainer.exe` (separate window) or `Stronghold4Loader.exe` (console).
+3. `Stronghold4Loader.exe` starts the game if it is closed (the first time, select `Stronghold4.exe` in the game's main folder). With `Stronghold4Trainer.exe`, start the game yourself. The trainer is injected automatically.
+4. Load a match, then use the buttons or press **F3** / **Insert** in game to open the menu.
 
 Run as administrator if it cannot open the game.
 
@@ -49,6 +49,6 @@ Both programs check GitHub on start and offer to install a newer version.
 **Stronghold 4** için oyun içi menülü ve ayrı pencereli trainer. Yalnızca tek oyunculu kullanım içindir.
 
 1. [Son sürümden](https://github.com/BartuAbiHD/Stronghold4-Trainer/releases/latest) zip'i indirip 3 dosyayı aynı klasöre çıkarın.
-2. `Stronghold4Trainer.exe` veya `Stronghold4Loader.exe` dosyasını çalıştırın.
-3. `Stronghold4Loader.exe`, oyun kapalıysa açar (ilk seferde oyunun ana dizinindeki `Stronghold4.exe` dosyasını seçin). `Stronghold4Trainer.exe` kullanıyorsanız oyunu kendiniz açın.
-4. Bir maç yükleyin, butonları veya oyun içinde **F3** / **INSERT** menüsünü kullanın.
+2. `Stronghold4Trainer.exe` (ayrı pencere) veya `Stronghold4Loader.exe` (konsol) dosyasını çalıştırın.
+3. `Stronghold4Loader.exe`, oyun kapalıysa açar (ilk seferde oyunun ana dizinindeki `Stronghold4.exe` dosyasını seçin). `Stronghold4Trainer.exe` kullanıyorsanız oyunu kendiniz açın. Trainer otomatik olarak enjekte edilir.
+4. Bir maç yükleyin, ardından butonları kullanın veya oyun içinde **F3** / **Insert** ile menüyü açın.
