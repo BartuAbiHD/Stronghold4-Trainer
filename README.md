@@ -23,7 +23,7 @@ Get the zip from the [latest release](https://github.com/BartuAbiHD/Stronghold4-
 ## Usage
 
 1. Run `Stronghold4Trainer.exe` (separate window) or `Stronghold4Loader.exe` (console).
-2. If the game is closed, it asks for your `Stronghold4.exe` once, then starts the game.
+2. If the game is closed, it asks you once for the `Stronghold4.exe` in the game's main folder, then starts the game.
 3. The trainer is injected automatically.
 4. Load a match, then use the buttons or press **F3** in game.
 
