@@ -50,5 +50,5 @@ Both programs check GitHub on start and offer to install a newer version.
 
 1. [Son sürümden](https://github.com/BartuAbiHD/Stronghold4-Trainer/releases/latest) zip'i indirip 3 dosyayı aynı klasöre çıkarın.
 2. `Stronghold4Trainer.exe` veya `Stronghold4Loader.exe` dosyasını çalıştırın.
-3. Oyun kapalıysa ilk seferde `Stronghold4.exe` dosyasını seçin; gerisi otomatik.
+3. Oyun kapalıysa ilk seferde oyunun ana dizinindeki `Stronghold4.exe` dosyasını seçin; gerisi otomatik.
 4. Bir maç yükleyin, butonları veya oyun içinde **F3** menüsünü kullanın.
